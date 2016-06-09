@@ -5,7 +5,7 @@ SSISProjectWeaver is a metadata-driven platform for the execution of SQL Server 
 ## Highlights
 1. 100% T-SQL based
 2. Compatible with SSIS 2012+
-3. Inter and intra-package dependency capabilities: Create metadata-based dependencies between packages within the same project as well as in other projects
+3. Inter and intra-project dependency capabilities: Create metadata-based dependencies between packages within the same project as well as in other projects
 4. SQL-based dependencies: Create package execution dependencies/triggers based on the result of any SQL statement that returns a bit value
 6. Custom SQL commands: Execute custom SQL within a batch/load without having to add or modify SSIS packages
 7. Leverages SSISDB: All execution status-based logic built on top of the out-of-the-box SSISDB database
