@@ -1,4 +1,4 @@
-## Requirements (for development)
+# Requirements (for development)
 1. Visual Studio 2012+. We use Visual Studio 2015 Community Edition.
 1. SSDT database and SSDT BI plugins for Visual Studio. If installed with SQL Server 2016, everything is included within a single install found under Installation -> Install SQL Server Data Tools.
 
