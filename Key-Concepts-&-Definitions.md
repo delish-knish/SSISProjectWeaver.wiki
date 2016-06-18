@@ -1,4 +1,4 @@
-**ETL Batch** An ETL Batch consists of a set of ETL Batch Phases which consist of a set of ETL Packages (SSIS packages). An ETL Batch is typically associated with a job, often a SQL Agent job. For example, a SQL Agent job named _Daily Data Warehouse Load_ could consist mainly of the execution of a ETL Batch named the same.
+**ETL Batch** An ETL Batch consists of a set of ETL Batch Phases which consist of a set of ETL Packages (SSIS packages). An ETL Batch is typically associated with a job, often a SQL Agent job. For example, a SQL Agent job named _Daily Data Warehouse Load_ could consist mainly of the execution of an ETL Batch by the same name.
 
 **ETL Batch Execution** An ETL Batch Execution is a running or completed instance of a batch as defined by an ETL Batch.
 
