@@ -1,0 +1,8 @@
+1. The first thing you'll want to do is clone this repository.
+1. Now open the SSISExecutionManager solution (SSISExecutionManager.sln) within a version of Visual Studio that supports SQL Server Database Projects (versions 2012 and higher) and SQL Server Integration Services (versions 2012 and higher). 
+1. Once the solution is loaded, build the entire solution so that the .ispac build output is available for deployment (assuming you want to deploy the example project(s)).
+1. Initiate the "Publish" of the SSISExecutionManager project by right-clicking on the project in the Solution Explorer and choosing Publish.
+1. When presented with the Publish Database dialog, click the Load Values button. Update the variable values to those that are appropriate for your environment. See the _SQLCMD Variables_ wiki page for full descriptions of the variables.
+1. Click the Edit button next to the Target database connection text box and configure the connection string for the 
+1. Click the publish button.
+1. Once the Publish process is complete there will be a new SSISExecutionManager database, SSISExecutionManagerExample1 SQL Agent job, and ExampleProjectA and ExampleProjectB under the SSISExecutionManager_Example1 folder in the Integration Services Catalog.
