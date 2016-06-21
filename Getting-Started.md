@@ -6,3 +6,6 @@
 1. Click the Edit button next to the Target database connection text box and configure the connection string for the 
 1. Click the publish button.
 1. Once the Publish process is complete there will be a new SSISExecutionManager database, SSISExecutionManagerExample1 SQL Agent job, and ExampleProjectA and ExampleProjectB under the SSISExecutionManager_Example1 folder in the Integration Services Catalog.
+1. Attempt to run the SSISExecutionManagerExample1 SQL Agent job. If everything was deployed correctly it should execute successfully in a minute or so. 
+1. Explore the data in the SSISExecutionManager for both configuration data (ctl schema) as well as for execution data (log schema). This will help you familiarize yourself with how to control the execution behavior of SSIS Project Weaver.
+1. If you'd like to get a better understanding of how the project works you can walk through the code starting with the ctl.ExecuteETLBatch stored procedure and review the Entry Point wiki page.
