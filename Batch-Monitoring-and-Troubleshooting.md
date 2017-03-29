@@ -90,7 +90,7 @@ Sometimes it will be necessary to completely stop a batch and possibly create a 
 
 ***Canceling a Batch***
 Follow these steps to cancel a batch:
-1. Click the _Cancel_ button on the ETL Batch Executions report -OR- Execute the following stored procedure
+1. Click the _Cancel_ button on the ETL Batch Executions report -OR- Execute the following stored procedure<br>
 `     EXEC [ctl].[EndETLBatchExecution]`
         `@ETLBatchExecutionId = _BatchExecutionId to Cancel_`
         `,@ETLBatchStatusId = 10 --Manually Ended/Canceled`
