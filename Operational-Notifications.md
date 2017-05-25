@@ -5,4 +5,6 @@ This notification will alert a user-configurable email distribution list of any 
 This notification will alert a user-configurable email distribution list of queries being blocked for longer than a user configurable duration.
 ## SSIS Error
 This notification is enabled by default during the execution of all ETL Batch Executions to send notifications of errors as they are encountered but it can also be scheduled to run and report all errors logged to SSSIDB over a user-configurable time interval.
+##ETL Batch Status
+This notification provides status information for a specific batch execution, giving administrators and end-users insight into the progress of a batch. A typical use case is an 8am notification providing information about a nightly the status of a nightly job, alerting those interested of any delays.
 
