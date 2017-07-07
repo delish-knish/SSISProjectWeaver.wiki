@@ -7,7 +7,7 @@ To add or update an SSIS package that is to execute as part of an ETL Batch use 
     EXEC	[SSISExecutionManager].[cfg].[SaveETLPackage]
                 @SSISDBPackageName = N'MyPackage.dtsx', --The package to be added/updated. Be sure to include the .dtsx extension.
                 @SSISDBProjectName = N'MyIntegrationProject', 
-                @SSISDBFolderName = N'MySSISDBFolder', --Typically "PURE EDW"
+                @SSISDBFolderName = N'MySSISDBFolder', 
                 @Comments = N'Anything of interest that an admin might want to know.',
                 @EntryPointSSISDBPackageName = N'MyParentPackage.dtsx', --If this child is called by a parent package enter the package name. Otherwise, NULL.
                 @EnabledInd = 1, --Should this package be executed or ingored.
