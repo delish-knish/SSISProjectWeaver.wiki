@@ -6,7 +6,7 @@
 ![Publish](https://github.com/delish-knish/SSISProjectWeaver/blob/master/Documentation/Screenshots/Getting%20Started/2%20Publish.png)
 1. When presented with the Publish Database dialog, click the _Load Values_ button. Update the variable values to those that are appropriate for your environment. See the _SQLCMD Variables_ wiki page for full descriptions of the variables.
 ![Load Values](https://github.com/delish-knish/SSISProjectWeaver/blob/master/Documentation/Screenshots/Getting%20Started/3%20Load%20Values.png)
-1. Click the _Edit_ button next to the _Target database connection_ text box and configure the connection string for the 
+1. Click the _Edit_ button next to the _Target database connection_ text box and configure the connection string for the target database. If the database does not yet exist you will not be able to test the connection but a the deployment process will create a new database for you. 
 ![Database Config](https://github.com/delish-knish/SSISProjectWeaver/blob/master/Documentation/Screenshots/Getting%20Started/4%20Database%20Connection%20Config.png)
 1. Click the _Publish_ button.
 ![Publish](https://github.com/delish-knish/SSISProjectWeaver/blob/master/Documentation/Screenshots/Getting%20Started/5%20Publish.png)
