@@ -1,3 +1,7 @@
+# Batch Dashboard
+Overview of a batch including currently running packages, last 10 events, package group gantt chart, packages in a failed state and more.
+![Dashboard](https://github.com/delish-knish/SSISProjectWeaver/blob/master/Documentation/Screenshots/Reporting/ETLBatchDashboard.PNG)
+
 # Batch Execution History
 Note the ability to cancel a running batch directly from within the report.
 ![Execution History](https://github.com/delish-knish/SSISProjectWeaver/blob/master/Documentation/Screenshots/Reporting/ETLBatchExecutions.PNG)
