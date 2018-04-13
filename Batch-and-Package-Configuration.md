@@ -10,7 +10,16 @@ To add or update an SSIS package that is to execute as part of an ETL Batch use 
                 @SSISDBFolderName = N'MySSISDBFolder', 
                 @Comments = N'Anything of interest that an admin might want to know.',
                 @EntryPointSSISDBPackageName = N'MyParentPackage.dtsx', --If this child is called by a parent package enter the package name. Otherwise, NULL.
-                @EnabledInd = 1, --Should this package be executed or ingored.
+                @Use32BitDtExecInd = 0 --Requires the 32-bit dtexec
+
+### Add or Update ETL Package Group/ETL Package Relationship
+For a package to be executed as part of a batch, it must belong to a Package Group.
+
+    EXEC	[SSISExecutionManager].[cfg].[SaveETLPackageGroup_ETLPackage]
+                @ETLPackageGroupId = 1, --PK of the group to add the package to. A package must belong to a group if it's going to be executed by a batch.
+                @ETLPackageId = 123, --PK of the package 
+                @EnabledInd = 1, --True if it is to be executed. False if it is to be ignored.
+                @IgnoreForBatchCompleteInd = 0, --True if the owning batch should be considered complete regardless of the outcome of the package execution. Otherwise False.
                 @ReadyForExecutionInd = 1, 
                 @BypassEntryPointInd = 0, --This is a child package but needs to be executed directly. This is on a case by case basis and should not be defaulted to true.
                 @IgnoreDependenciesInd = 0, --Execute the package regardless of the state of its dependencies. This is on a case by case basis and should not be defaulted to true.
@@ -23,18 +32,7 @@ To add or update an SSIS package that is to execute as part of an ETL Batch use 
                 @ExecuteThursdayInd = 1,
                 @ExecuteFridayInd = 1,
                 @ExecuteSaturdayInd = 1,
-                @Use32BitDtExecInd = 0, --Requires the 32-bit dtexec
                 @SupportSeverityLevelId = 1
-
-### Add or Update ETL Package Group/ETL Package Relationship
-For a package to be executed as part of a batch, it must belong to a Package Group.
-
-    EXEC	[SSISExecutionManager].[cfg].[SaveETLPackageGroup_ETLPackage]
-                @ETLPackageGroupId = 1, --PK of the group to add the package to. A package must belong to a group if it's going to be executed by a batch.
-                @ETLPackageId = 123, --PK of the package 
-                @EnabledInd = 1, --True if it is to be executed. False if it is to be ignored.
-                @IgnoreForBatchCompleteInd = 0 --True if the owning batch should be considered complete regardless of the outcome of the package execution. Otherwise False.
-
 ### Add or Update ETL Package Dependency
 Packages can be configured to be dependent on the successful execution of another package.
 
