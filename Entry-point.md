@@ -4,4 +4,4 @@ The entry-point to the SSISExecutionManager process is a stored procedure named 
 
 **`@SSISEnvironmentName`** VARCHAR(128): This is the SSISDB catalog environment name to be used to retrieve configuration values for the execution.
 
-**`@ETLBatchId`** INT: This parameter refers to the ID found in the ctl.ETLBatch table which contains Batch definitions. Batch definitions contain phases which contain the ETL packages to be executed. 
+**`@ETLBatchId`** INT: This parameter refers to the ID found in the ctl.ETLBatch table which contains Batch definitions. Batch definitions contain groups which contain the ETL packages to be executed. 
